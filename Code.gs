@@ -1,15 +1,10 @@
 const NIVEAUX = ['A1','A2','B1','B2','C1','C2'], EXAMENS = ['Goethe','telc','ÖSD','ECL'];
 
-function doPost(e) {
-  let out;
-  try {
-    const q = JSON.parse(e.postData.contents);
-    const actions = { inscrire, resultat, demander, repondre, supprimer };
-    if (!Object.prototype.hasOwnProperty.call(actions, q.name)) throw new Error('طلب ماشي معروف.');
-    out = { data: actions[q.name](q.body) ?? null };
-  } catch (err) { out = { error: err.message }; }
-  return ContentService.createTextOutput(JSON.stringify(out)).setMimeType(ContentService.MimeType.JSON);
+function doGet() {
+  return HtmlService.createHtmlOutputFromFile('Index').setTitle('Deutsch Lkolchy')
+    .addMetaTag('viewport', 'width=device-width, initial-scale=1');
 }
+function adresse() { return ScriptApp.getService().getUrl(); }
 
 function feuille_(nom, titres) {
   const props = PropertiesService.getScriptProperties();
