@@ -1,15 +1,10 @@
-طريقة النشر (Google Apps Script)
+Code.gs فيه الموقع كامل. ما كتحتاج حتى ملف آخر باش تنشر.
 
-إلا كان عندك من قبل Code.gs وفيه ناس مسجلين: ما تمسحوش. هاد Code.gs جديد وكيخدم بقاعدة بيانات جديدة.
+1. script.google.com > New project.
+2. ف Code.gs مسح كلشي، لصق محتوى هاد Code.gs، وحفظ.
+3. Deploy > New deployment > Web app.
+4. Execute as: Me. Who has access: Anyone. Deploy ووافق على الصلاحيات.
+5. الرابط اللي كيسالي ب /exec هو الموقع ديالك.
 
-1. دخل ل script.google.com ودير New project.
-2. ف Code.gs مسح كلشي ولصق محتوى Code.gs.
-3. دير + ثم HTML، سميه Index (بالضبط)، ولصق محتوى Index.html.
-4. Deploy > New deployment > Web app
-   Execute as: Me
-   Who has access: Anyone
-5. وافق على الصلاحيات، ونسخ الرابط اللي كيسالي ب /exec.
-6. جرب بجوج تيليفونات (نفس المدينة والنيفو): تسجيل، طلب، قبول، مسح.
-
-قاعدة البيانات: ملف "Deutsch Lkolchy DB" كيتصاوب بوحدو ف Google Drive. ما تشاركوش مع حتى واحد.
-منين تبدل شي كود: Deploy > Manage deployments > Edit > New version.
+logo.png: اللوغو للقناة والسوشيال ميديا.
+ما تطلعش هادشي ل GitHub.
